@@ -1,1 +1,1 @@
-Welcome to the central_app wiki!
+Benvenuti nella wiki della applicazione di controllo della tgc!
